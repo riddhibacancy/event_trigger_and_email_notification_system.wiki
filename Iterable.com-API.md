@@ -18,27 +18,33 @@ To set up and run the application, follow these steps:
     cd event_trigger_and_email_notification_system
     ```
 
-3. Install dependencies:
+3. Create db file and put appropriate ENV variable values:
+
+    ```bash
+    cp config/database.sample.yml config/database.yml
+    ```
+
+4. Install dependencies:
 
     ```bash
     bundle install
     ```
 
-4. Set up the database:
+5. Set up the database:
 
     ```bash
     rails db:setup
     ```
 
-5. Start the Rails server:
+6. Start the Rails server:
 
     ```bash
     rails server
     ```
 
-6. Open your web browser and navigate to [http://localhost:3000](http://localhost:3000) to access the application.
+7. Open your web browser and navigate to [http://localhost:3000](http://localhost:3000) to access the application.
 
-7. Run the test cases:
+8. Run the test cases:
 
     ```bash
     bundle exec rake test
