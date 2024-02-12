@@ -52,7 +52,7 @@ The application includes over-the-wire mocks for interactions with the iterable.
 
 While implementing the solution, several trade-offs and decisions were made:
 
-- **Use of WebMock**: We chose to use WebMock for mocking interactions with the Iterable API. WebMock provides a simple and flexible way to mock HTTP requests and responses in Ruby applications.
+- **Use of WebMock**: We chose to use WebMock for mocking interactions with the Iterable API. WebMock provides a simple and flexible way to mock HTTP requests and responses in Ruby applications. Mocking HTTP requests allows you to test our controller actions in isolation without relying on external services.
 
 - **Authentication**: We have used Devise for user authentication, which is a popular choice for authentication in Rails applications.
 
