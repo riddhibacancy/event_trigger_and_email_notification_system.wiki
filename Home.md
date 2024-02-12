@@ -1,4 +1,4 @@
-# Events Application
+# Event Trigger and Email Notification
 
 This repository contains the source code, assets, and documentation for the Events application.
 
