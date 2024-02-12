@@ -58,6 +58,3 @@ While implementing the solution, several trade-offs and decisions were made:
 
 - **Test Coverage**: We ensured thorough test coverage for the application, including controller and service tests. This ensures that the application behaves as expected and provides confidence when making changes or adding new features.
 
-- **Documentation**: We provided clear and comprehensive documentation in the README file to guide users on setting up and running the application. Additionally, we discussed the use of over-the-wire mocks and explained the rationale behind certain decisions made during implementation.
-
-Overall, these decisions were made to ensure the reliability, maintainability, and ease of use of the Events application.
