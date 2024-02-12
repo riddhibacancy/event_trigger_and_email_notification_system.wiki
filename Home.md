@@ -38,6 +38,12 @@ To set up and run the application, follow these steps:
 
 6. Open your web browser and navigate to [http://localhost:3000](http://localhost:3000) to access the application.
 
+7. Run the test cases:
+
+    ```bash
+    bundle exec rake test
+    ```
+
 ## Over-the-Wire Mocks for Iterable.com API
 
 The application includes over-the-wire mocks for interactions with the iterable.com API. These mocks are implemented using WebMock to simulate requests and responses from the Iterable API endpoints. By using mocks, we can test the application's behavior without actually making requests to the external API.
@@ -48,7 +54,7 @@ While implementing the solution, several trade-offs and decisions were made:
 
 - **Use of WebMock**: We chose to use WebMock for mocking interactions with the Iterable API. WebMock provides a simple and flexible way to mock HTTP requests and responses in Ruby applications.
 
-- **Validation**: We added validations to the Event model to ensure that required fields such as title and description are present. These validations help maintain data integrity and prevent invalid data from being saved to the database.
+- **Authentication**: We have used Devise for user authentication, which is a popular choice for authentication in Rails applications.
 
 - **Test Coverage**: We ensured thorough test coverage for the application, including controller and service tests. This ensures that the application behaves as expected and provides confidence when making changes or adding new features.
 
