@@ -1,6 +1,6 @@
 # Event Trigger and Email Notification
 
-This repository contains the source code, assets, and documentation for the Events application.
+This repository contains the source code, assets, and documentation for the application.
 
 ## Setting Up and Running the Application
 
