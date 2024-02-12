@@ -9,13 +9,13 @@ To set up and run the application, follow these steps:
 1. Clone the repository to your local machine:
 
     ```bash
-    git clone https://github.com/bhaveshsalujaror/event_notification_app.git
+    git clone https://github.com/riddhibacancy/event_trigger_and_email_notification_system.git
     ```
 
 2. Navigate to the project directory:
 
     ```bash
-    cd events_notification_application
+    cd event_trigger_and_email_notification_system
     ```
 
 3. Install dependencies:
